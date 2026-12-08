@@ -1,0 +1,20 @@
+name = "sag2"
+pages_build_output_dir = "./dist"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# File records and the parsed text. D1 is strongly consistent, so an upload is
+# visible in the list immediately (KV was tried first and is not: its list is
+# eventually consistent and returned nothing right after a successful upload).
+[[d1_databases]]
+binding = "DB"
+database_name = "sag2-kb"
+database_id = "320d9904-2e5d-4af5-84c8-cf0c580442c0"
+
+# Chunk vectors: 384 dimensions, cosine — matches @cf/baai/bge-small-en-v1.5.
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "sag2-kb"
+
+[ai]
+binding = "AI"

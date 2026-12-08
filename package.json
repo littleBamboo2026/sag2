@@ -1,0 +1,29 @@
+{
+  "name": "sag2",
+  "version": "0.1.0",
+  "description": "Minimal knowledge-base Q&A: assistant-ui thread, file upload/parse/delete, on-demand index refresh (Cloudflare Workers)",
+  "scripts": {
+    "test": "node tests/check_chunk.mjs && node tests/check_parse.mjs && node tests/check_keyword.mjs && node tests/check_worker.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "type": "module",
+  "dependencies": {
+    "@assistant-ui/react": "^0.15.38",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "unpdf": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "wrangler": "^4.171.1"
+  },
+  "private": true
+}
