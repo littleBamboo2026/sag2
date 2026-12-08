@@ -25,6 +25,7 @@
 npm install
 npm test            # 四个检查脚本：切分、解析、关键词检索、Worker API
 npm run typecheck   # tsc --noEmit
+npm run test:ui     # 构建后在 jsdom 里挂载真实产物，驱动一次提问（无浏览器时的界面验证）
 npm run build       # 产物在 dist/
 npm run dev         # Vite 开发服务器，/api 代理到 127.0.0.1:8787（另开 npx wrangler dev）
 ```
